@@ -1,6 +1,9 @@
 # Jhonata Leôncio Pereira
 
-<img align="right" src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="144" alt="Computador retrô com a mensagem Data doesn't lie">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy_s.gif">
+  <img align="right" src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.webp" width="144" alt="Computador retrô com a mensagem Data doesn't lie">
+</picture>
 
 **Engenharia de Dados e Automação**
 
