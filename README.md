@@ -1,15 +1,14 @@
 # Jhonata Leôncio Pereira
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy_s.gif">
-  <img align="right" src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.webp" width="144" alt="Computador retrô com a mensagem Data doesn't lie">
-</picture>
+<img align="right" src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.webp" width="144" alt="Computador retrô com a mensagem Data doesn't lie">
 
 **Engenharia de Dados e Automação**
 
 Desenvolvo pipelines de dados e integrações que automatizam rotinas, validam dados e tornam falhas rastreáveis. Trabalho com Python, SQL, n8n, APIs REST e Docker.
 
 <br clear="both">
+
+![Texto animado com Python, SQL, n8n, ETL/ELT, APIs REST e Docker](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=800&color=38BDF8&width=430&repeat=true&lines=Python+%C2%B7+SQL+%C2%B7+n8n;ETL%2FELT+%C2%B7+APIs+REST;Docker+%C2%B7+Integra%C3%A7%C3%A3o+de+sistemas)
 
 ## Projetos em destaque
 
@@ -30,6 +29,13 @@ Desenvolvo pipelines de dados e integrações que automatizam rotinas, validam d
 - **AcadOps · outubro de 2026.** Adicionei testes automatizados e integração contínua em três versões do Python. [Pull request](https://github.com/leoncio90/acadops-pipeline-medalhao/pull/1)
 
 [Atividade atualizada no GitHub](https://github.com/leoncio90?tab=overview)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leoncio90/leoncio90/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/leoncio90/leoncio90/output/github-contribution-grid-snake.svg" alt="Animação Snake no calendário de contribuições do GitHub">
+</picture>
+
+![Sequência de contribuições no GitHub](https://streak-stats.demolab.com?user=leoncio90&theme=tokyonight&locale=pt_BR&hide_border=true)
 
 ## Experiência
 
