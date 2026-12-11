@@ -35,7 +35,9 @@ Desenvolvo pipelines de dados e integrações que automatizam rotinas, validam d
   <img src="https://raw.githubusercontent.com/leoncio90/leoncio90/output/github-contribution-grid-snake.svg" alt="Animação Snake no calendário de contribuições do GitHub">
 </picture>
 
-![Sequência de contribuições no GitHub](https://streak-stats.demolab.com?user=leoncio90&theme=tokyonight&locale=pt_BR&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=leoncio90&amp;theme=tokyonight&amp;locale=pt_BR&amp;hide_border=true" alt="Sequência de contribuições no GitHub">
+</p>
 
 ## Experiência
 
